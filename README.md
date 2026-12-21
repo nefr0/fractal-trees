@@ -25,3 +25,9 @@ This is how the _Realistic Tree_ is generated as:
 
 ## Warning:
 The _Artistic Tree_ and _Realistic Tree_ are very computation intensive. You can safely let it complete computation for the former. For the later, please use caution as it may crash the browser. Also, avoid using Firefox.
+
+## License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+Licensed under [MITNC-1.0](LICENSE) (MIT + NO CLAUDE License).
